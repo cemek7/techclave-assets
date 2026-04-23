@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" fill="none">
+  <rect width="1200" height="560" fill="#0D1117"/>
+  <rect x="56" y="118" width="200" height="132" rx="20" fill="#161B22" stroke="#30363D"/>
+  <rect x="324" y="118" width="200" height="132" rx="20" fill="#161B22" stroke="#30363D"/>
+  <rect x="592" y="118" width="200" height="132" rx="20" fill="#161B22" stroke="#30363D"/>
+  <rect x="860" y="118" width="284" height="132" rx="20" fill="#161B22" stroke="#30363D"/>
+  <rect x="324" y="334" width="468" height="138" rx="20" fill="#132A25" stroke="#285E52"/>
+  <text x="92" y="166" fill="#E6EDF3" font-size="28" font-family="Arial, sans-serif" font-weight="700">Discovery</text>
+  <text x="92" y="204" fill="#8B949E" font-size="20" font-family="Arial, sans-serif">Instagram or referral</text>
+  <text x="369" y="166" fill="#E6EDF3" font-size="28" font-family="Arial, sans-serif" font-weight="700">WhatsApp</text>
+  <text x="361" y="204" fill="#8B949E" font-size="20" font-family="Arial, sans-serif">Questions and timing</text>
+  <text x="625" y="166" fill="#E6EDF3" font-size="28" font-family="Arial, sans-serif" font-weight="700">Manual Booking</text>
+  <text x="624" y="204" fill="#8B949E" font-size="20" font-family="Arial, sans-serif">Reply when someone is free</text>
+  <text x="904" y="166" fill="#E6EDF3" font-size="28" font-family="Arial, sans-serif" font-weight="700">Revenue Risk</text>
+  <text x="902" y="204" fill="#8B949E" font-size="20" font-family="Arial, sans-serif">Delay, missed follow-up, no reminder</text>
+  <text x="368" y="382" fill="#E6EDF3" font-size="32" font-family="Arial, sans-serif" font-weight="700">What the business needs</text>
+  <text x="368" y="422" fill="#9EEBCF" font-size="20" font-family="Arial, sans-serif">Faster replies • clear confirmation • reminders • staff handoff • customer context</text>
+  <path d="M256 184H324" stroke="#58A6FF" stroke-width="4"/>
+  <path d="M524 184H592" stroke="#58A6FF" stroke-width="4"/>
+  <path d="M792 184H860" stroke="#58A6FF" stroke-width="4"/>
+  <path d="M692 250V308H558" stroke="#F78166" stroke-width="4" stroke-dasharray="10 10"/>
+  <path d="M424 334V308H558" stroke="#2EA043" stroke-width="4"/>
+  <text x="56" y="56" fill="#E6EDF3" font-size="34" font-family="Arial, sans-serif" font-weight="700">For many small businesses, WhatsApp already is the operating layer</text>
+  <text x="56" y="520" fill="#8B949E" font-size="20" font-family="Arial, sans-serif">The opportunity is not forcing a new workflow. It is structuring the one that already exists.</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" fill="none">
+  <rect width="1200" height="520" fill="#0D1117"/>
+  <rect x="56" y="92" width="180" height="120" rx="18" fill="#161B22" stroke="#30363D"/>
+  <rect x="288" y="92" width="180" height="120" rx="18" fill="#161B22" stroke="#30363D"/>
+  <rect x="520" y="92" width="180" height="120" rx="18" fill="#161B22" stroke="#30363D"/>
+  <rect x="752" y="92" width="180" height="120" rx="18" fill="#161B22" stroke="#30363D"/>
+  <rect x="984" y="92" width="160" height="120" rx="18" fill="#161B22" stroke="#30363D"/>
+  <rect x="288" y="308" width="180" height="120" rx="18" fill="#132A25" stroke="#285E52"/>
+  <rect x="520" y="308" width="180" height="120" rx="18" fill="#132A25" stroke="#285E52"/>
+  <rect x="752" y="308" width="180" height="120" rx="18" fill="#132A25" stroke="#285E52"/>
+  <text x="92" y="136" fill="#E6EDF3" font-size="28" font-family="Arial, sans-serif" font-weight="700">Task Input</text>
+  <text x="90" y="174" fill="#8B949E" font-size="20" font-family="Arial, sans-serif">Messy user ask</text>
+  <text x="320" y="136" fill="#E6EDF3" font-size="28" font-family="Arial, sans-serif" font-weight="700">State</text>
+  <text x="320" y="174" fill="#8B949E" font-size="20" font-family="Arial, sans-serif">What is known?</text>
+  <text x="553" y="136" fill="#E6EDF3" font-size="28" font-family="Arial, sans-serif" font-weight="700">Tools</text>
+  <text x="552" y="174" fill="#8B949E" font-size="20" font-family="Arial, sans-serif">Bounded actions</text>
+  <text x="779" y="136" fill="#E6EDF3" font-size="28" font-family="Arial, sans-serif" font-weight="700">Checks</text>
+  <text x="786" y="174" fill="#8B949E" font-size="20" font-family="Arial, sans-serif">Did it work?</text>
+  <text x="1015" y="136" fill="#E6EDF3" font-size="28" font-family="Arial, sans-serif" font-weight="700">Recovery</text>
+  <text x="1008" y="174" fill="#8B949E" font-size="20" font-family="Arial, sans-serif">Fallback path</text>
+  <text x="313" y="352" fill="#E6EDF3" font-size="28" font-family="Arial, sans-serif" font-weight="700">Good Loop</text>
+  <text x="313" y="390" fill="#9EEBCF" font-size="20" font-family="Arial, sans-serif">Small actions</text>
+  <text x="548" y="352" fill="#E6EDF3" font-size="28" font-family="Arial, sans-serif" font-weight="700">Verify</text>
+  <text x="544" y="390" fill="#9EEBCF" font-size="20" font-family="Arial, sans-serif">Check before risk</text>
+  <text x="780" y="352" fill="#E6EDF3" font-size="28" font-family="Arial, sans-serif" font-weight="700">Recover</text>
+  <text x="775" y="390" fill="#9EEBCF" font-size="20" font-family="Arial, sans-serif">Ask, retry, stop</text>
+  <path d="M236 152H288" stroke="#58A6FF" stroke-width="4"/>
+  <path d="M468 152H520" stroke="#58A6FF" stroke-width="4"/>
+  <path d="M700 152H752" stroke="#58A6FF" stroke-width="4"/>
+  <path d="M932 152H984" stroke="#58A6FF" stroke-width="4"/>
+  <path d="M610 212V268" stroke="#F78166" stroke-width="4" stroke-dasharray="10 10"/>
+  <path d="M840 212V268" stroke="#F78166" stroke-width="4" stroke-dasharray="10 10"/>
+  <path d="M378 308V268H840" stroke="#2EA043" stroke-width="4"/>
+  <text x="56" y="44" fill="#E6EDF3" font-size="34" font-family="Arial, sans-serif" font-weight="700">AI agent systems fail when the loop is missing structure</text>
+  <text x="56" y="478" fill="#8B949E" font-size="20" font-family="Arial, sans-serif">Model quality matters. State, tools, checks, and recovery usually matter first.</text>
+</svg>
